@@ -1,0 +1,14 @@
+
+*{
+    margin: 50px;
+}
+
+p{
+    background-color: aquamarine;
+    border: solid;
+    border-width: 8px;
+    border-color: rgb(179, 111, 29);
+    border-radius: 20px;
+
+    padding: 20px;
+}
